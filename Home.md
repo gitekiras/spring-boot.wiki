@@ -1,4 +1,4 @@
-#Welcome to the spring-boot tutorials Wiki
+#Spring Boot Tutorials
 
 ##Spring Security Integration
 *   [Custom Login Url](https:://)
